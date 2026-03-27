@@ -1,7 +1,7 @@
 <script setup></script>
 
 <template>
-  <h1>You did it!</h1>
+  <h1>Films</h1>
 
   <nav>
     <RouterLink to="/">Home  </RouterLink>
@@ -16,7 +16,7 @@
 
 <style scoped>
 nav a{
-  display: block;
+  display: block; 
 }
 </style>
  
