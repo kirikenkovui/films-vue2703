@@ -1,8 +1,8 @@
 <script setup>
 import { getData } from './data'
-import {computed} from "vue";
+import { ref } from "vue";
 
-const data = computed(() => getData())
+const data = ref(getData())
 
 </script>
 
