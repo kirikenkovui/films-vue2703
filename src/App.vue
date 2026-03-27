@@ -2,13 +2,21 @@
 
 <template>
   <h1>You did it!</h1>
+
   <nav>
-    <RouterLink to="/">Go to Home</RouterLink>
-    <RouterLink to="/detail/1">Go to About</RouterLink>
+    <RouterLink to="/">Home  </RouterLink>
+    <RouterLink to="/detail/1">  About</RouterLink>
   </nav>
+
   <main>
     <RouterView />
   </main>
+  
 </template>
 
-<style scoped></style>
+<style scoped>
+nav a{
+  display: block;
+}
+</style>
+ 
