@@ -141,7 +141,7 @@ select {
     appearance: none;
     background: var(--border-bg);
     border-radius: var(--size-border-radius);
-    border: solid var(--size-border-width) var(--border-bg-alt);
+    border: 1px solid #333333;
     color: inherit;
     display: block;
     outline: 0;
@@ -154,8 +154,8 @@ select {
 
 input[type="text"]:focus,
 select:focus {
-    border-color: var(--border);
-    box-shadow: 0 0 0 1px var(--border);
+    border-color: #eeeeee;
+    box-shadow: 0 0 0 1px #eeeeee;
 }
 
 select {
@@ -196,8 +196,20 @@ select option {
 
 .wrapper {
     display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    grid-template-columns: repeat(3, 1fr);
     gap: 20px;
+}
+
+@media screen and (max-width: 900px) {
+    .wrapper {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media screen and (max-width: 600px) {
+    .wrapper {
+        grid-template-columns: 1fr;
+    }
 }
 
 .box {
@@ -208,6 +220,7 @@ select option {
     background: var(--border-bg);
     display: flex;
     flex-direction: column;
+    justify-content: space-between;
 }
 
 .box .name {
@@ -229,18 +242,21 @@ select option {
 }
 
 .card-meta .tags {
-    font-size: 0.8rem;
-    color: var(--fg-light);
+    font-size: 0.7rem;
+    color: #cccccc;
     display: inline-block;
     background: var(--border-bg-alt);
-    padding: 0.2rem 0.5rem;
-    border-radius: var(--size-border-radius);
+    padding: 0.3rem 0.6rem;
+    border-radius: 4px;
+    text-transform: uppercase;
+    letter-spacing: var(--letter-spacing);
 }
 
 .reviews {
     font-size: 0.9rem;
     margin-bottom: 1.5rem;
-    color: var(--fg-light);
+    color: #cccccc;
+    margin-top: auto;
 }
 
 ul.actions {

@@ -135,11 +135,11 @@ h3.minor {
 
 #film.image.main {
     display: block;
-    margin: 0 0 var(--size-element-margin) 0;
+    margin: 0 0 2rem 0;
     width: 100%;
     height: 300px;
     background-color: rgba(255, 255, 255, 0.05);
-    border-radius: var(--size-border-radius);
+    border-radius: 8px;
     background-image: repeating-linear-gradient(
         45deg,
         rgba(255,255,255,0.025),
@@ -170,13 +170,16 @@ h3.minor {
 }
 
 .revie-text {
-    font-size: 1.5rem;
+    font-size: 1.2rem;
     font-weight: var(--font-weight-bold);
-    color: var(--fg-bold);
-    border: solid 2px var(--border);
-    padding: 0.25rem 1rem;
-    border-radius: var(--size-border-radius);
+    color: var(--bg);
+    background: linear-gradient(135deg, #d4af37, #f3e5ab);
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+    padding: 0.4rem 1.2rem;
+    border-radius: 20px;
     margin: 0;
+    text-transform: uppercase;
+    letter-spacing: var(--letter-spacing);
 }
 
 .separator {
@@ -330,10 +333,10 @@ ul.actions li:first-child {
     position: absolute;
     top: 0;
     right: 0;
-    width: 4rem;
-    height: 4rem;
+    width: 5rem;
+    height: 5rem;
     cursor: pointer;
-    text-indent: 4rem;
+    text-indent: 5rem;
     overflow: hidden;
     white-space: nowrap;
     border-bottom: 0;
@@ -344,8 +347,8 @@ ul.actions li:first-child {
     content: '';
     display: block;
     position: absolute;
-    top: 0.75rem;
-    left: 0.75rem;
+    top: 1.25rem;
+    left: 1.25rem;
     width: 2.5rem;
     height: 2.5rem;
     border-radius: 100%;
